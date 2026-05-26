@@ -1,10 +1,10 @@
-import { ArrowRight, Bell, BookHeart, Lotus, MessageCircle, ShieldCheck, Sparkles, type LucideIcon } from "lucide-react";
+import { ArrowRight, Bell, BookHeart, Heart, MessageCircle, ShieldCheck, Sparkles, type LucideIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button, Card, PageTitle } from "../components/ui";
 
 const modules: Array<[string, LucideIcon]> = [
   ["Mi historia íntima", BookHeart],
-  ["Deseo, cuerpo y emociones", Lotus],
+  ["Deseo, cuerpo y emociones", Heart],
   ["Comunicación y vínculo", MessageCircle],
   ["Límites, seguridad y placer", ShieldCheck],
   ["Integración personal", Sparkles],
